@@ -1,0 +1,54 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: maindoc-db
+    environment:
+      POSTGRES_USER: maindoc
+      POSTGRES_PASSWORD: maindoc
+      POSTGRES_DB: maindoc
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/init.sql:/docker-entrypoint-initdb.d/01-vector.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U maindoc -d maindoc"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  mcp:
+    build: .
+    command: ["python", "mcp_server.py"]
+    environment:
+      MCP_HOST: 0.0.0.0
+      MCP_PORT: "8000"
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - db
+
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://maindoc:maindoc@db:5432/maindoc
+      MCP_URL: http://mcp:8000/mcp
+      OLLAMA_URL: http://host.docker.internal:11434
+      TELEGRAM_TOKEN: ${TELEGRAM_TOKEN:-}
+      DISCORD_TOKEN: ${DISCORD_TOKEN:-}
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      db:
+        condition: service_healthy
+      mcp:
+        condition: service_started
+
+volumes:
+  pgdata:

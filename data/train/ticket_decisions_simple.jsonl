@@ -1,0 +1,38 @@
+{"instruction": "Le voyant orange est allumé sur le panneau du convoyeur C3 et le tapis s'est arrêté.", "output": "DECISION: ticket\nPRIORITE: haute"}
+{"instruction": "Le voyant orange clignote par intermittence sur le convoyeur C3 depuis ce matin.", "output": "DECISION: ticket\nPRIORITE: moyenne"}
+{"instruction": "J'ai vu un voyant orange sur la presse P1 au changement d'outil, la cadence a chuté.", "output": "DECISION: ticket\nPRIORITE: moyenne"}
+{"instruction": "La courroie du convoyeur C3 fait un bruit de frottement depuis deux jours.", "output": "DECISION: ticket\nPRIORITE: moyenne"}
+{"instruction": "Il y a une fuite d'air au niveau du vérin de blocage de la presse P1.", "output": "DECISION: ticket\nPRIORITE: haute"}
+{"instruction": "Capteur de porte du convoyeur C3 défaillant, contact intermittent.", "output": "DECISION: ticket\nPRIORITE: moyenne"}
+{"instruction": "Le détecteur de présence est encrassé, le tapis ne redémarre plus.", "output": "DECISION: ticket\nPRIORITE: haute"}
+{"instruction": "Alimentation 24 V instable dans l'armoire, le voyant orange s'allume par temps froid.", "output": "DECISION: ticket\nPRIORITE: moyenne"}
+{"instruction": "Pression d'air mesurée à 4 bar au lieu de 6 sur le vérin.", "output": "DECISION: ticket\nPRIORITE: moyenne"}
+{"instruction": "Le message Surcharge s'affiche au démarrage du convoyeur C3.", "output": "DECISION: ticket\nPRIORITE: haute"}
+{"instruction": "Fin de course mal positionné sur la presse P1, voyant orange au changement d'outil.", "output": "DECISION: ticket\nPRIORITE: moyenne"}
+{"instruction": "Le connecteur du faisceau est oxydé sur le panneau de commande C3.", "output": "DECISION: ticket\nPRIORITE: moyenne"}
+{"instruction": "Voyant orange permanent, tapis arrêté, aucune intervention en cours.", "output": "DECISION: ticket\nPRIORITE: haute"}
+{"instruction": "La courroie est désalignée et la presse P1 perd en cadence.", "output": "DECISION: ticket\nPRIORITE: moyenne"}
+{"instruction": "Le capteur de poids n'est plus étalonné après la maintenance de la semaine dernière.", "output": "DECISION: ticket\nPRIORITE: moyenne"}
+{"instruction": "Une vis de fixation manque sur le carter de la presse P1.", "output": "DECISION: ticket\nPRIORITE: faible"}
+{"instruction": "Le voyant vert est allumé, la machine tourne normalement.", "output": "DECISION: pas de ticket"}
+{"instruction": "Que signifie le voyant orange sur le panneau de commande ?", "output": "DECISION: pas de ticket"}
+{"instruction": "Où se trouve le manuel de la presse P1 ?", "output": "DECISION: pas de ticket"}
+{"instruction": "Quelle est la pression recommandée pour le vérin ?", "output": "DECISION: pas de ticket"}
+{"instruction": "L'intervention de la semaine dernière a remplacé le capteur A17.", "output": "DECISION: pas de ticket"}
+{"instruction": "Le technicien a déjà nettoyé le détecteur hier, tout est rentré dans l'ordre.", "output": "DECISION: pas de ticket"}
+{"instruction": "Comment lire les codes d'erreur du panneau ?", "output": "DECISION: pas de ticket"}
+{"instruction": "La machine est à l'arrêt pour la pause déjeuner.", "output": "DECISION: pas de ticket"}
+{"instruction": "Le voyant orange s'est éteint tout seul après redémarrage.", "output": "DECISION: pas de ticket"}
+{"instruction": "Je voudrais connaître la procédure de nettoyage hebdomadaire.", "output": "DECISION: pas de ticket"}
+{"instruction": "Quel est le délai de garantie du capteur A17 ?", "output": "DECISION: pas de ticket"}
+{"instruction": "La température du moteur est stable à 42 degrés.", "output": "DECISION: pas de ticket"}
+{"instruction": "Voyant orange sur C3 + perte de cadence + bruit anormal.", "output": "DECISION: ticket\nPRIORITE: haute"}
+{"instruction": "Le tapis du convoyeur C3 avance par à-coups.", "output": "DECISION: ticket\nPRIORITE: moyenne"}
+{"instruction": "Détecteur de présence recouvert de poussière, la machine refuse de démarrer.", "output": "DECISION: ticket\nPRIORITE: haute"}
+{"instruction": "Le voyant rouge est allumé et la presse est arrêtée en sécurité.", "output": "DECISION: ticket\nPRIORITE: haute"}
+{"instruction": "Jeu important dans le galet de la courroie de C3.", "output": "DECISION: ticket\nPRIORITE: moyenne"}
+{"instruction": "L'écran du panneau de commande ne s'allume plus.", "output": "DECISION: ticket\nPRIORITE: haute"}
+{"instruction": "Le bouton d'arrêt d'urgence reste enfoncé après manipulation.", "output": "DECISION: ticket\nPRIORITE: haute"}
+{"instruction": "Les interventions précédentes mentionnaient déjà ce voyant orange en septembre.", "output": "DECISION: ticket\nPRIORITE: moyenne"}
+{"instruction": "La documentation indique que le voyant orange signale une alerte non bloquante.", "output": "DECISION: pas de ticket"}
+{"instruction": "Peut-on préparer un ticket pour la fuite d'air du vérin ?", "output": "DECISION: ticket\nPRIORITE: haute"}

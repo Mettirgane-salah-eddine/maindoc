@@ -1,0 +1,26 @@
+# --- Python ---
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# --- Données locales ---
+data/pgdata/
+data/images/
+data/ops.db
+data/ops.db-shm
+data/ops.db-wal
+data/raw/*.pdf
+!data/raw/.gitkeep
+*.log
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Divers ---
+.DS_Store
+Thumbs.db

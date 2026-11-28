@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Manuel de maintenance — Convoyeur C3</title>
+<style>
+@page { size: A4; margin: 18mm 16mm; }
+body { font-family: Calibri, Arial, sans-serif; font-size: 11pt; color: #1f2937; line-height: 1.45; }
+h1 { font-size: 22pt; color: #0f172a; border-bottom: 2px solid #f59e0b; }
+h2 { font-size: 15pt; color: #0f172a; margin-top: 22px; border-bottom: 1px solid #cbd5e1; }
+h3 { font-size: 12pt; color: #b45309; margin-top: 16px; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 9.5pt; }
+th { background: #fef3c7; text-align: left; }
+th, td { border: 1px solid #94a3b8; padding: 5px 7px; vertical-align: top; }
+tr { page-break-inside: avoid; }
+img { width: 100%; max-width: 680px; border: 1px solid #cbd5e1; }
+code { background: #f1f5f9; padding: 1px 4px; }
+</style>
+</head>
+<body>
+
+<h1>Manuel de maintenance — Convoyeur C3</h1>
+<p><strong>Référence :</strong> DOC-C3-2026 · <strong>Équipement :</strong> convoyeur à tapis C3 ·
+<strong>Version :</strong> 2.1 · <strong>Domaine :</strong> maintenance de première niveau.</p>
+
+<h2>1. Présentation de l'équipement</h2>
+<p>Le convoyeur C3 assure le transfert des cartons entre la zone de préparation et la zone
+d'emballage. Il est piloté par un automate et un panneau de commande local. La vitesse nominale
+du tapis est de 0,8 m/s. La pression d'air du vérin de blocage doit être réglée entre 5,5 et 6,5 bar.</p>
+<p>Toute intervention doit être précédée d'une mise en sécurité : arrêt, consignation et
+contrôle de l'absence de tension. Le technicien habilité est seul responsable de la remise en service.</p>
+
+<h2>2. Panneau de commande et voyants</h2>
+<p>Le panneau comporte un écran et quatre voyants : MARCHE (vert), ARRET (rouge), ALERTE (orange)
+et MAINT. (jaune). La figure 1 montre l'état du panneau lorsqu'une alerte de nettoyage est active.</p>
+<img src="ressources/panneau.png" alt="Panneau de commande du convoyeur C3 avec voyant orange">
+<p><em>Figure 1 — Panneau de commande C3. Le voyant orange « ALERTE » est allumé.</em></p>
+
+<h3>2.1 Signification des voyants</h3>
+<table>
+<tr><th>Voyant</th><th>Couleur</th><th>Signification</th><th>Action requise</th></tr>
+<tr><td>MARCHE</td><td>Vert</td><td>Convoyeur en fonctionnement normal</td><td>Aucune</td></tr>
+<tr><td>ARRET</td><td>Rouge</td><td>Arrêt de sécurité ou défaut bloquant</td><td>Vérifier l'arrêt d'urgence, puis réarmer</td></tr>
+<tr><td>ALERTE</td><td>Orange</td><td>Le détecteur de présence est encrassé ; le tapis peut s'arrêter</td><td>Nettoyer le détecteur, puis réinitialiser</td></tr>
+<tr><td>ALERTE</td><td>Orange clignotant</td><td>Demande de nettoyage du capteur A17 en cours</td><td>Exécuter la procédure 4.2</td></tr>
+<tr><td>MAINT.</td><td>Jaune</td><td>Maintenance préventive à planifier</td><td>Consulter le plan de maintenance</td></tr>
+</table>
+
+<h3>2.2 Lecture de l'écran</h3>
+<p>Lorsque le voyant orange est allumé, l'écran affiche <code>ALERTE : NETTOYAGE</code> suivi de
+l'identifiant du capteur concerné. Le message <code>PRESSION BASSE</code> indique une pression
+inférieure à 5,5 bar. Le message <code>SURCHARGE</code> indique un poids détecté supérieur à la
+valeur nominale.</p>
+
+<h2>3. Procédures de maintenance</h2>
+<h3>3.1 Nettoyage du détecteur de présence</h3>
+<ol>
+<li>Mettre le convoyeur à l'arrêt et consigner l'armoire.</li>
+<li>Déposer le capot de protection du détecteur.</li>
+<li>Nettoyer la lentille avec un chiffon doux et de l'alcool à 90 %.</li>
+<li>Vérifier que le câblage n'est pas pincé.</li>
+<li>Remettre sous tension et appuyer sur REINIT pendant 3 secondes.</li>
+<li>Vérifier que le voyant orange s'éteint et que le tapis redémarre.</li>
+</ol>
+
+<h3>3.2 Remplacement du capteur de porte A17</h3>
+<ol>
+<li>Consigner l'armoire et déconnecter le connecteur du capteur A17.</li>
+<li>Déviser les deux vis de fixation M4.</li>
+<li>Installer le capteur neuf et reconnecter le faisceau.</li>
+<li>Régler la distance de détection à 8 mm.</li>
+<li>Effectuer trois cycles d'ouverture/fermeture avant remise en service.</li>
+</ol>
+
+<h3>3.3 Réglage de la pression d'air</h3>
+<p>Avec la machine à l'arrêt, régler le détendeur à 6,0 bar. Contrôler l'absence de fuite sur le
+raccord du vérin avec de l'eau savonneuse. Une pression instable par temps froid peut indiquer
+une alimentation 24 V défaillante dans l'armoire.</p>
+
+<h2>4. Tableau des interventions courantes</h2>
+<table>
+<tr><th>Symptôme</th><th>Cause probable</th><th>Action</th><th>Pièce</th><th>Durée</th></tr>
+<tr><td>Voyant orange permanent</td><td>Détecteur encrassé</td><td>Nettoyage et réinitialisation</td><td>Aucune</td><td>20 min</td></tr>
+<tr><td>Voyant orange par temps froid</td><td>Alimentation 24 V instable</td><td>Remplacement de l'alimentation</td><td>Alim 24 V / 5 A</td><td>90 min</td></tr>
+<tr><td>Arrêt sur voyant orange</td><td>Pression d'air insuffisante</td><td>Réglage du détendeur à 6 bar</td><td>Joint 8 mm</td><td>30 min</td></tr>
+<tr><td>Message SURCHARGE</td><td>Capteur de poids non étalonné</td><td>Recalibration du capteur</td><td>Aucune</td><td>25 min</td></tr>
+<tr><td>Baisse de cadence</td><td>Courroie désalignée</td><td>Réalignement et tension</td><td>Courroie B42</td><td>70 min</td></tr>
+</table>
+
+<h2>5. Consignes de sécurité</h2>
+<p>Le système d'assistance documentaire ne pilote aucun équipement. Il ne remplace pas un
+technicien habilité. Toute modification du convoyeur doit être validée par une personne avant
+application. En cas de voyant rouge, arrêter immédiatement la machine et contacter le service
+maintenance.</p>
+
+</body>
+</html>

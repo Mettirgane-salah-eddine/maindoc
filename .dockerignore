@@ -1,0 +1,10 @@
+.venv/
+.git/
+__pycache__/
+*.py[cod]
+data/pgdata/
+data/images/
+data/raw/*.pdf
+data/ops.db
+*.log
+.env
